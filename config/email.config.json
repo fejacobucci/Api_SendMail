@@ -1,0 +1,21 @@
+{
+  "smtp": {
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "secure": false,
+    "auth": {
+      "user": "${SMTP_USER}",
+      "pass": "${SMTP_PASS}"
+    }
+  },
+  "from": {
+    "name": "Minha Loja",
+    "email": "contato@minhaloja.com.br"
+  },
+  "replyTo": null,
+  "defaultTemplate": {
+    "subject": "Recebemos sua compra, {{nomeCliente}}!",
+    "bodyHtml": "<div style=\"font-family: Arial, sans-serif; font-size: 15px; color: #222;\"><h2>Obrigado pela sua compra, {{nomeCliente}}!</h2><p>Confirmamos o recebimento do seu pedido:</p><ul><li><strong>Produto:</strong> {{nomeProduto}}</li><li><strong>Valor:</strong> R$ {{valor}}</li><li><strong>Data da compra:</strong> {{dataCompra}}</li></ul><p>Qualquer dúvida, é só responder este e-mail.</p></div>",
+    "bodyText": "Obrigado pela sua compra, {{nomeCliente}}! Produto: {{nomeProduto}} | Valor: R$ {{valor}} | Data: {{dataCompra}}"
+  }
+}
